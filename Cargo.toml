@@ -1,0 +1,24 @@
+[package]
+name = "cropst"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+eframe = "0.33.0"
+image = "0.25.9"
+rfd = "0.17.2"
+
+[profile.release]
+opt-level = 2
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
+
+[package.metadata.bundle]
+name = "Cropst"
+identifier = "com.skubb.cropst"
+icon = ["icon.icns"]
+version = "1.0.0"
+copyright = "Copyright 2222 Mr Skubb"
+category = "Productivity"
